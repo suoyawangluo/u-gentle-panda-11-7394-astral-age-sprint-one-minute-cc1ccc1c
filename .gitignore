@@ -1,0 +1,9 @@
+kit/
+kit.tar.gz
+clips/
+shots/
+preview/
+audio.wav
+requirements.json
+scenes/media-generation-*.jpg
+scenes/media-generation-*.json
