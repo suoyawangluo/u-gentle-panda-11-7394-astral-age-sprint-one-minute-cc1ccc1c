@@ -22,4 +22,4 @@ Everything in the video is original and made by this entry: the two hero stills 
 ./build-video.sh   # writes video.mp4 and keyframes.jpg
 ```
 
-`main.ts` was run twice in two different output directories; both `entry.png` files are byte-identical to `keyframes.jpg` (sha256 `149b6935…`).
+`main.ts` was run twice in two different output directories; both `entry.png` files are byte-identical to `keyframes.jpg` (sha256 `1d3c47aa…`).
